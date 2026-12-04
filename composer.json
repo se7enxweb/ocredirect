@@ -1,6 +1,6 @@
 {
-    "name": "opencontent/ocredirect-ls",
-    "description": "Opencontent Redirect",
+    "name": "se7enxweb/ocredirect",
+    "description": "Adds a redirect module that sends Exponential visitors from a submitted node ID to that node's page.",
     "type": "exponential-extension",
     "authors": [        
         {
